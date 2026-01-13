@@ -1,0 +1,48 @@
+/* 1. Reset and Font */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    padding: 20px;
+}
+
+header, footer {
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* 2. Center the Form Container */
+main {
+    max-width: 500px;
+    margin: 0 auto; /* Centers horizontally */
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* 3. Style Labels and Inputs */
+label {
+    display: block; /* Puts label on its own line */
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%; /* Full width */
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+}
+
+/* 4. Button with Hover */
+button {
+    width: 100%;
+    padding: 10px;
+    background: blue;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkblue;
+}
+
